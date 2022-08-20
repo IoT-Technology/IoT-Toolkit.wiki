@@ -6,7 +6,23 @@
 
 # CoAP protocol 
 
+### Discover
+
+### Get
+
+### Post
+
+### Put
+
+### Delete
+
 # MQTT protocol
+
+### Describe 
+
+### Subscribe 
+
+### Publish
 
 # Contributing
 
