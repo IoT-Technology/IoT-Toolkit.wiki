@@ -1,31 +1,13 @@
-# Main features
+## Home
 
-# Installation
+## Installation
 
-# Internationalization
+## Settings
 
-# CoAP protocol 
+## MQTT
 
-### Discover
+## CoAP
 
-### Get
+## NB-IoT 
 
-### Post
-
-### Put
-
-### Delete
-
-# MQTT protocol
-
-### Describe 
-
-### Subscribe 
-
-### Publish
-
-# Contributing
-
-# QA
-
-# RoadMap
+## Test
