@@ -37,8 +37,7 @@
   <tr>
     <td width='33%'>
       <h4>&#128147; ANSI Colors and Styles Help</h4>
-       颜色使命令输出看起来好看，将重要元素与其余部分进行对比，
-       减少用户认知负荷;
+       Colors make command output look good, contrast important elements with the rest, and reduce user cognitive load;
     </td>
     <td width='33%'>
       <h4>&#128101; Modern Design</h4>
@@ -73,8 +72,9 @@ user-friendly CoAP protocol client toolkit (reference:toolkit coap -h)
 disc:           list available resources
 get:            Request data from CoAP Resource
 post:           Create/Update data in CoAP Resource
-put             Update data in CoAP Resource
-false
+put:            Update data in CoAP Resource
+delete:         Delete CoAP Resource
+
 user-friendly MQTT protocol client toolkit (reference:toolkit mqtt -h)
 publish:        publish a message to the broker
 subscribe:      subscribe for updates from the broker
@@ -92,9 +92,33 @@ toolkit [subCommand] [OPTION] [OPTION]
 ## Supported Protocols at start
 
 - MQTT
+
 - CoAP
+
 
 ## Basic MQTT usages
 
+[![asciicast](https://asciinema.org/a/585759.svg)](https://asciinema.org/a/585759)
+
+```bash
+toolkit mqtt pub
+```
+This command:
+
+- connects an mqtt client to a broker located on host(for example: test.mosquitto.org) and port(1883),
+
+- publishes a message to a defined topic
+
+
+
 
 ## Basic CoAP usages
+
+[![asciicast](https://asciinema.org/a/585753.svg)](https://asciinema.org/a/585753)
+
+```bash
+toolkit coap get coap://coap.me/test
+```
+This command:
+
+- obtain the information from  `coap://coap.me/test`
