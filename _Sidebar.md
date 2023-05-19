@@ -16,7 +16,17 @@
     <img height="50" src="https://user-images.githubusercontent.com/23117382/239459192-ab8c9320-fe46-4c06-b422-48522871bf77.jpeg" alt="toolkit-MQTT">
 </p>
 
-## MQTT
+## [MQTT](https://github.com/IoT-Technology/IoT-Toolkit/wiki/MQTT)
+
+**Synopsis**
+
+- `toolkit mqtt desc`: introduction and description of MQTT protocol;
+
+- `toolkit mqtt set`: mqtt settings information management;
+
+- `toolkit mqtt pub`: publish a message to the broker;
+
+- `toolkit mqtt get`: subscribe for updates from the broker;
 
 ---
 

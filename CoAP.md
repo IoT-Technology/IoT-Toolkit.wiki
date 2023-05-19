@@ -43,6 +43,9 @@ Developed by mushuwei
 
 - `toolkit coap del`: Delete CoAP Resource;
 
+
+---
+
 ## Introduce and description
 
 ```bash
@@ -69,6 +72,8 @@ The Official address: https://coap.technology/
 The English reference: https://www.rfc-editor.org/rfc/rfc7252.html
 ```
 
+---
+
 ## List available resources
 
 **usage:**
@@ -78,6 +83,9 @@ The English reference: https://www.rfc-editor.org/rfc/rfc7252.html
 | uri    | URI of the server to connect to |
 
 [![asciicast](https://asciinema.org/a/585823.svg)](https://asciinema.org/a/585823)
+
+
+---
 
 ## Request data from CoAP Resource
 
@@ -89,6 +97,8 @@ The English reference: https://www.rfc-editor.org/rfc/rfc7252.html
 | -a     | --accept     | accepted response content-type  |
 
 [![asciicast](https://asciinema.org/a/585825.svg)](https://asciinema.org/a/585825)
+
+---
 
 ## Create/Update data in CoAP Resource
 
@@ -102,6 +112,8 @@ The English reference: https://www.rfc-editor.org/rfc/rfc7252.html
 
 [![asciicast](https://asciinema.org/a/585832.svg)](https://asciinema.org/a/585832)
 
+---
+
 ## Update data in CoAP Resource
 
 **usage:**
@@ -114,6 +126,8 @@ The English reference: https://www.rfc-editor.org/rfc/rfc7252.html
 | -p     | --payload    |                                 |
 
 [![asciicast](https://asciinema.org/a/585833.svg)](https://asciinema.org/a/585833)
+
+---
 
 ## Delete CoAP Resource
 
