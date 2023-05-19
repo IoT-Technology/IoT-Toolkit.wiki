@@ -26,6 +26,18 @@
 
 ## [CoAP](https://github.com/IoT-Technology/IoT-Toolkit/wiki/CoAP)
 
+### [Synopsis](https://github.com/IoT-Technology/IoT-Toolkit/wiki/CoAP#synopsis)
+
+### [List available resources](https://github.com/IoT-Technology/IoT-Toolkit/wiki/CoAP#list-available-resources)
+
+### [request data from coap resource](https://github.com/IoT-Technology/IoT-Toolkit/wiki/CoAP#request-data-from-coap-resource)
+
+### [create/update data in coap resource](https://github.com/IoT-Technology/IoT-Toolkit/wiki/CoAP#createupdate-data-in-coap-resource)
+
+### [update data in coap resource](https://github.com/IoT-Technology/IoT-Toolkit/wiki/CoAP#update-data-in-coap-resource)
+
+### [delete coap resource](https://github.com/IoT-Technology/IoT-Toolkit/wiki/CoAP#delete-coap-resource)
+
 ---
 
 <p align="left">
