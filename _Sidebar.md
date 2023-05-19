@@ -26,17 +26,21 @@
 
 ## [CoAP](https://github.com/IoT-Technology/IoT-Toolkit/wiki/CoAP)
 
-### [Synopsis](https://github.com/IoT-Technology/IoT-Toolkit/wiki/CoAP#synopsis)
+**Synopsis**
 
-### [List available resources](https://github.com/IoT-Technology/IoT-Toolkit/wiki/CoAP#list-available-resources)
+- `toolkit coap desc`: introduction and description of CoAP protocol;
 
-### [request data from coap resource](https://github.com/IoT-Technology/IoT-Toolkit/wiki/CoAP#request-data-from-coap-resource)
+- `toolkit coap mt`: List supported MIME types;
 
-### [create/update data in coap resource](https://github.com/IoT-Technology/IoT-Toolkit/wiki/CoAP#createupdate-data-in-coap-resource)
+- `toolkit coap disc`: list available resources;
 
-### [update data in coap resource](https://github.com/IoT-Technology/IoT-Toolkit/wiki/CoAP#update-data-in-coap-resource)
+- `toolkit coap get`: Request data from CoAP Resource;
 
-### [delete coap resource](https://github.com/IoT-Technology/IoT-Toolkit/wiki/CoAP#delete-coap-resource)
+- `toolkit coap post`: Create/Update data in CoAP Resource;
+
+- `toolkit coap put`: Update data in CoAP Resource;
+
+- `toolkit coap del`: Delete CoAP Resource;
 
 ---
 
