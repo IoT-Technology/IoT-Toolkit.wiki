@@ -18,7 +18,7 @@
 
 ## [MQTT](https://github.com/IoT-Technology/IoT-Toolkit/wiki/MQTT)
 
-**Synopsis**
+**Synopsis:**
 
 - `toolkit mqtt desc`: introduction and description of MQTT protocol;
 
@@ -26,7 +26,7 @@
 
 - `toolkit mqtt pub`: publish a message to the broker;
 
-- `toolkit mqtt get`: subscribe for updates from the broker;
+- `toolkit mqtt sub`: subscribe for updates from the broker;
 
 ---
 
@@ -36,7 +36,7 @@
 
 ## [CoAP](https://github.com/IoT-Technology/IoT-Toolkit/wiki/CoAP)
 
-**Synopsis**
+**Synopsis:**
 
 - `toolkit coap desc`: introduction and description of CoAP protocol;
 
