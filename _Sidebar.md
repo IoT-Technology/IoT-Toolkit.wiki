@@ -1,6 +1,6 @@
 ## Home
 
-## [Installation]()
+## [Installation](https://github.com/IoT-Technology/IoT-Toolkit/wiki/Installation)
 
 ## Settings
 
