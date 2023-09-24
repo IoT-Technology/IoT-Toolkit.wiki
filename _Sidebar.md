@@ -18,25 +18,30 @@
 
 ## [MQTT](https://github.com/IoT-Technology/IoT-Toolkit/wiki/MQTT)
 
-### [Publish](https://github.com/IoT-Technology/IoT-Toolkit/wiki/mqtt_publish)
-
-### [Subscribe](https://github.com/IoT-Technology/IoT-Toolkit/wiki/mqtt_subscribe)
-
-### [Unsubscribe](https://github.com/IoT-Technology/IoT-Toolkit/wiki/mqtt_unsubscribe)
-
-### [Disconnect](https://github.com/IoT-Technology/IoT-Toolkit/wiki/mqtt_disconnect)
-
-### [List](https://github.com/IoT-Technology/IoT-Toolkit/wiki/mqtt_list)
-
-### [Exit](https://github.com/IoT-Technology/IoT-Toolkit/wiki/exit)
-
-**Synopsis:**
-
+### [Describe](https://github.com/IoT-Technology/IoT-Toolkit/wiki/mqtt_describe)
 - `toolkit mqtt desc`: introduction and description of MQTT protocol;
+
+
+### [Settings](https://github.com/IoT-Technology/IoT-Toolkit/wiki/mqtt_settings)
 
 - `toolkit mqtt set`: mqtt settings information management;
 
+### [Shell-Mode](https://github.com/IoT-Technology/IoT-Toolkit/wiki/mqtt_shell)
 - `toolkit mqtt shell`: mqtt shell mode;
+
+#### [Publish](https://github.com/IoT-Technology/IoT-Toolkit/wiki/mqtt_publish)
+
+#### [Subscribe](https://github.com/IoT-Technology/IoT-Toolkit/wiki/mqtt_subscribe)
+
+#### [Unsubscribe](https://github.com/IoT-Technology/IoT-Toolkit/wiki/mqtt_unsubscribe)
+
+#### [Disconnect](https://github.com/IoT-Technology/IoT-Toolkit/wiki/mqtt_disconnect)
+
+#### [List](https://github.com/IoT-Technology/IoT-Toolkit/wiki/mqtt_list)
+
+#### [Exit](https://github.com/IoT-Technology/IoT-Toolkit/wiki/exit)
+
+
 
 ---
 
