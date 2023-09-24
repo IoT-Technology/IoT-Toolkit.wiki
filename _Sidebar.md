@@ -18,15 +18,25 @@
 
 ## [MQTT](https://github.com/IoT-Technology/IoT-Toolkit/wiki/MQTT)
 
+### [Publish](https://github.com/IoT-Technology/IoT-Toolkit/wiki/mqtt_publish)
+
+### [Subscribe](https://github.com/IoT-Technology/IoT-Toolkit/wiki/mqtt_subscribe)
+
+### [Unsubscribe](https://github.com/IoT-Technology/IoT-Toolkit/wiki/mqtt_unsubscribe)
+
+### [Disconnect](https://github.com/IoT-Technology/IoT-Toolkit/wiki/mqtt_disconnect)
+
+### [List](https://github.com/IoT-Technology/IoT-Toolkit/wiki/mqtt_list)
+
+### [Exit](https://github.com/IoT-Technology/IoT-Toolkit/wiki/exit)
+
 **Synopsis:**
 
 - `toolkit mqtt desc`: introduction and description of MQTT protocol;
 
 - `toolkit mqtt set`: mqtt settings information management;
 
-- `toolkit mqtt pub`: publish a message to the broker;
-
-- `toolkit mqtt sub`: subscribe for updates from the broker;
+- `toolkit mqtt shell`: mqtt shell mode;
 
 ---
 

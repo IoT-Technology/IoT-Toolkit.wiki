@@ -9,7 +9,7 @@
 
 **Toolkit** is a client-side command line tool that supports multiple iot protocols.
 
- CoAP, MQTT and NB-IoT(China Telecom AEP platform, China Mobile OneNET platform) protocols are currently supported, and more protocols will be supported in the future. 
+ CoAP, MQTT and NB-IoT(Lightweight M2M) protocols are currently supported, and more protocols will be supported in the future. 
  
  Toolkit provides a modern design, automatic completion, multi-language configuration, good user interaction, and easy operation. 
  
