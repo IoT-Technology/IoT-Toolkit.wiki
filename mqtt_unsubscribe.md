@@ -20,10 +20,10 @@ Connect a client which is identified by `test mosquitto client1` and subscribe i
 Welcome to Toolkit v0.7.0
 
 Press Ctrl+C or `exit` to exit the REPL
-used: ?”´  unused: ?Ÿ¢
+used: ?  unused: ?
 
-?Ÿ¢ 0: test mosquitto client1@test.mosquitto.org:1883
-?Ÿ¢ 1: test mosquitto client2@test.mosquitto.org:1883
+? 0: test mosquitto client1@test.mosquitto.org:1883
+? 1: test mosquitto client2@test.mosquitto.org:1883
 new > add a new config settings
 Please select your mqtt configs: > 0
 you typed:0
